@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="lib" path="jxl-2.6.jar"/>
+	<classpathentry kind="lib" path="mysql-connector-java-5.0.8-bin.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib/commons-codec-1.6.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/animal-sniffer-annotations-1.14.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/checker-compat-qual-2.5.2.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/commons-collections-3.2.1-1.0.0.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/commons-logging-1.2.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/error_prone_annotations-2.1.3.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/google-api-client-1.30.2.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/google-api-client-android-1.30.2.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/google-api-client-appengine-1.30.2.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/google-api-client-gson-1.30.2.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/google-api-client-jackson2-1.30.2.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/google-api-client-java6-1.30.2.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/google-api-client-protobuf-1.30.2.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/google-api-client-servlet-1.30.2.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/google-api-client-xml-1.30.2.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/google-api-services-androidpublisher-v3-rev130-1.25.0.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/google-http-client-1.30.1.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/google-http-client-android-1.30.1.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/google-http-client-appengine-1.30.1.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/google-http-client-gson-1.30.1.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/google-http-client-jackson2-1.30.1.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/google-http-client-protobuf-1.30.1.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/google-http-client-xml-1.30.1.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/google-oauth-client-1.30.1.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/google-oauth-client-appengine-1.30.1.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/google-oauth-client-java6-1.30.1.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/google-oauth-client-servlet-1.30.1.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/grpc-context-1.19.0.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/gson-2.8.5.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/guava-26.0-android.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/httpclient-4.5.9.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/httpcore-4.4.11.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/j2objc-annotations-1.1.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/jackson-core-2.9.9.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/jdo2-api-2.3-eb.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/jsr305-3.0.2.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/opencensus-api-0.21.0.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/opencensus-contrib-http-util-0.21.0.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/protobuf-java-2.6.1.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/transaction-api-1.1.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/lib_v3/xpp3-1.1.4c.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/java-json.jar"/>
+	<classpathentry kind="lib" path="G:/workspace new/ServerKpahHDNew/javax.json-api-1.0-javadoc.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>

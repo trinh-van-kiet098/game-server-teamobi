@@ -1,0 +1,14 @@
+# Bỏ qua các file nén dung lượng lớn
+*.rar
+*.zip
+*.7z
+*.tar.gz
+
+# Bỏ qua thư mục build & IDE (Java / IntelliJ)
+target/
+build/
+out/
+.idea/
+*.iml
+*.class
+*.log
